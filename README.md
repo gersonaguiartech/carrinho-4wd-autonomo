@@ -39,25 +39,6 @@ Abra um sketch por vez na Arduino IDE, selecione Arduino Uno e a porta correspon
 - [ ] Integrar sensor de obstáculos.
 
 Veja o [histórico de testes](docs/testes.md) e a [documentação acadêmica](docs/tde.md).
-
-## Equipe
-
-- Andrey Ramos
-- Arthur Rocha
-- Ayllon Victor
-- Cauet Souza
-- Davi da Silva Santos
-- Dheniff Karoliny
-- Emmanuela Silva
-- Francisco Kauã
-- Gerson Silva Aguiar
-- Giulio Nicolau
-- Israel Silva
-- João Carlos Araujo de Carvalho Filho
-- João Gabriel Ferreira de Paiva
-- Julio Nogueira Souza Ribeiro
-- Lucas Cadilhe Goncalves
-- Pedro Lucas Oliveira Santos
 - Ricardo Henrique
 
 ## Licença
