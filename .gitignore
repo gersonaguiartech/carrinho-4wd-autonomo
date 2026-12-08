@@ -1,0 +1,9 @@
+*.hex
+*.elf
+*.bin
+*.o
+build/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
